@@ -1,1 +1,1 @@
-WIP
+Documentation available in English and Chinese.
