@@ -15,7 +15,7 @@ cd myblog
 Add serene theme:
 
 ```sh
-git submodule add https://github.com/isunjn/serene.git theme/serene
+git submodule add https://github.com/isunjn/serene.git themes/serene
 ```
 
 ## Directory Structure
