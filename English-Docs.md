@@ -230,6 +230,10 @@ Since Shortcodes is not a standard Markdown format, if your article needs to be 
 
 Zola itself provides some built-in Shortcodes, see its [documentation](https://www.getzola.org/documentation/content/shortcodes/#built-in-shortcodes).
 
+## KaTex
+
+You can set `math = true` in the front matter to enable KaTex support. Wrap any [valid KaTeX syntax](https://katex.org/docs/supported.html) with `$...$` for inline Mathematics and `$$...$$` for block Mathematics.
+
 ## Writing process
 
 Create a new article file under `myblog/content/blog`, zola does not have a command to create a default template file, you may need to save the template yourself, the possible templates are as follows:
@@ -248,6 +252,7 @@ tags = ["one", "two", "three"]
 lang = "en"
 toc = true
 show_comment = true
+math = false
 cc_license = true
 outdate_warn = true
 outdate_warn_days = 120
