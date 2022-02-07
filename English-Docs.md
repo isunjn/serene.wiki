@@ -230,9 +230,9 @@ Since Shortcodes is not a standard Markdown format, if your article needs to be 
 
 Zola itself provides some built-in Shortcodes, see its [documentation](https://www.getzola.org/documentation/content/shortcodes/#built-in-shortcodes).
 
-## KaTex
+## KaTeX
 
-You can set `math = true` in the front matter to enable KaTex support. Wrap any [valid KaTeX syntax](https://katex.org/docs/supported.html) with `$...$` for inline Mathematics and `$$...$$` for block Mathematics.
+You can set `math = true` in the front matter to enable KaTeX support. Wrap any [valid KaTeX syntax](https://katex.org/docs/supported.html) with `$...$` for inline Mathematics and `$$...$$` for block Mathematics.
 
 ## Writing process
 
