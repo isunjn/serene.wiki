@@ -232,7 +232,21 @@ Zola itself provides some built-in Shortcodes, see its [documentation](https://w
 
 ## KaTeX
 
-You can set `math = true` in the front matter to enable KaTeX support. Wrap any [valid KaTeX syntax](https://katex.org/docs/supported.html) with `$...$` for inline Mathematics and `$$...$$` for block Mathematics.
+You can set `math = true` in the front matter to enable [KaTeX](https://katex.org/) support. Wrap any [valid KaTeX syntax](https://katex.org/docs/supported.html) with `$...$` for inline Mathematics and `$$...$$` for block Mathematics.
+
+## Mermaid
+
+Set `mermaid = true` in the front matter to enable [Mermaid](https://github.com/mermaid-js/mermaid) support. Use shortcode to insert a mermaid diagram:
+
+```md
+{% mermaid() %}
+flowchart LR
+A[Hard] -->|Text| B(Round)
+B --> C{Decision}
+C -->|One| D[Result 1]
+C -->|Two| E[Result 2]
+{% end %}
+```
 
 ## Writing process
 
@@ -253,6 +267,7 @@ lang = "en"
 toc = true
 show_comment = true
 math = false
+mermaid = false
 cc_license = true
 outdate_warn = true
 outdate_warn_days = 120
