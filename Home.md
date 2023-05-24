@@ -1,1 +1,1 @@
-Documentation available in English and Chinese.
+Documentation moved to README
